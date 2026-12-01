@@ -14,7 +14,7 @@ title: Publications
 ## Learning Theory and Optimization
 <hr class="section-divider" />
 
-1. Zhanpeng Zhou, Wenjie Zhou, **Yufei Gu**, Juqiu Wang, Guanwei Zhang, Ruobing Xie, Xianbiao Qi, Yushi Bai, Kaifeng Lyu, Shunyu Yao. *From LR to ELR: A Better Heuristic for Pretraining Dynamics.* *Tencent Hunyuan Blog*, 2026. [\<blog\>](https://hy.tencent.ai/research/elr?langVersion=en)
+1. **Zhanpeng Zhou†, Wenjie Zhou†, Yufei Gu†**, Juqiu Wang, Guanwei Zhang, Ruobing Xie, Xianbiao Qi, Yushi Bai, Kaifeng Lyu, Shunyu Yao. *From LR to ELR: A Better Heuristic for Pretraining Dynamics.* *Tencent Hunyuan Blog*, 2026. [\<blog\>](https://hy.tencent.ai/research/elr?langVersion=en)
 
 2. **Yufei Gu**, Xie Zeke. *Mano: Restriking Manifold Optimization for LLM Training.* arXiv:2601.23000, 2026. [\<preprint\>](https://arxiv.org/abs/2601.23000)
 

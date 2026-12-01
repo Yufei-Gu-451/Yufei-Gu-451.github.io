@@ -51,7 +51,7 @@ title: Home
         <h2>Highlighted Work</h2>
         <hr class="hero-divider" />
         <ol class="bibliography-list">
-          <li>Zhanpeng Zhou, Wenjie Zhou, <strong>Yufei Gu</strong>, Juqiu Wang, Guanwei Zhang, Ruobing Xie, Xianbiao Qi, Yushi Bai, Kaifeng Lyu, Shunyu Yao. <em>From LR to ELR: A Better Heuristic for Pretraining Dynamics.</em> <em>Tencent Hunyuan Blog</em>, 2026. <a href="https://hy.tencent.ai/research/elr?langVersion=en">&lt;blog&gt;</a></li>
+          <li><strong>Zhanpeng Zhou†, Wenjie Zhou†, Yufei Gu†</strong>, Juqiu Wang, Guanwei Zhang, Ruobing Xie, Xianbiao Qi, Yushi Bai, Kaifeng Lyu, Shunyu Yao. <em>From LR to ELR: A Better Heuristic for Pretraining Dynamics.</em> <em>Tencent Hunyuan Blog</em>, 2026. <a href="https://hy.tencent.ai/research/elr?langVersion=en">&lt;blog&gt;</a></li>
           <li><strong>Yufei Gu</strong>, Xie Zeke. <em>Mano: Restriking Manifold Optimization for LLM Training.</em> arXiv:2601.23000, 2026. <a href="https://arxiv.org/abs/2601.23000">&lt;preprint&gt;</a></li>
           <li><strong>Tang Qian-Yuan†, Yufei Gu†</strong>, Cai Yunfeng, Sun Mingming, Li Ping, Xie Zeke, et al. <em>Investigating the Overlooked Hessian Structure: From CNNs to LLMs.</em> In <em>Proceedings of the 42nd International Conference on Machine Learning (ICML 2025)</em>. <a href="https://icml.cc/virtual/2025/poster/44080">&lt;poster&gt;</a></li>
           <li><strong>Yufei Gu</strong>, Xiaoqing Zheng, Tomaso Aste. <em>Unraveling the Enigma of Double Descent: an in-depth Analysis Through the Lens of Learned Feature Space.</em> In <em>Proceedings of the 12th International Conference on Learning Representations (ICLR 2024)</em>. <a href="https://iclr.cc/virtual/2024/poster/19184">&lt;poster&gt;</a></li>
