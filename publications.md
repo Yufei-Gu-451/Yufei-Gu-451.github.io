@@ -14,15 +14,17 @@ title: Publications
 ## Learning Theory and Optimization
 <hr class="section-divider" />
 
-1. **Yufei Gu**, Xie Zeke. *Mano: Restriking Manifold Optimization for LLM Training.* arXiv:2601.23000, 2026. [\<preprint\>](https://arxiv.org/abs/2601.23000)
+1. Zhanpeng Zhou, Wenjie Zhou, **Yufei Gu**, Juqiu Wang, Guanwei Zhang, Ruobing Xie, Xianbiao Qi, Yushi Bai, Kaifeng Lyu, Shunyu Yao. *From LR to ELR: A Better Heuristic for Pretraining Dynamics.* *Tencent Hunyuan Blog*, 2026. [\<blog\>](https://hy.tencent.ai/research/elr?langVersion=en)
 
-2. **Tang Qian-Yuan†, Yufei Gu†**, Cai Yunfeng, Sun Mingming, Li Ping, Xie Zeke, et al. *Investigating the Overlooked Hessian Structure: From CNNs to LLMs.* In *Proceedings of the 42nd International Conference on Machine Learning (ICML 2025)*. [\<poster\>](https://icml.cc/virtual/2025/poster/44080)
+2. **Yufei Gu**, Xie Zeke. *Mano: Restriking Manifold Optimization for LLM Training.* arXiv:2601.23000, 2026. [\<preprint\>](https://arxiv.org/abs/2601.23000)
 
-3. **Yufei Gu**, Xiaoqing Zheng, Tomaso Aste. *Unraveling the Enigma of Double Descent: an in-depth Analysis Through the Lens of Learned Feature Space.* In *Proceedings of the 12th International Conference on Learning Representations (ICLR 2024)*. [\<poster\>](https://iclr.cc/virtual/2024/poster/19184)
+3. **Tang Qian-Yuan†, Yufei Gu†**, Cai Yunfeng, Sun Mingming, Li Ping, Xie Zeke, et al. *Investigating the Overlooked Hessian Structure: From CNNs to LLMs.* In *Proceedings of the 42nd International Conference on Machine Learning (ICML 2025)*. [\<poster\>](https://icml.cc/virtual/2025/poster/44080)
 
-4. Zhao Ji, **Yufei Gu**, Shao Shitong, Zhou Xun, Xiang Liang, Xie Zeke. *Late-to-Early Training: LET LLMs Learn Earlier, So Faster and Better.* In *Proceedings of the 14th International Conference on Learning Representations (ICLR 2026)*. [\<poster\>](https://arxiv.org/abs/2602.05393)
+4. **Yufei Gu**, Xiaoqing Zheng, Tomaso Aste. *Unraveling the Enigma of Double Descent: an in-depth Analysis Through the Lens of Learned Feature Space.* In *Proceedings of the 12th International Conference on Learning Representations (ICLR 2024)*. [\<poster\>](https://iclr.cc/virtual/2024/poster/19184)
 
-5. Shao Shitong, **Yufei Gu**, Xie Zeke. *FastLightGen: Fast and Light Video Generation with Fewer Steps and Parameters.* In *Proceedings of The IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR 2026)*. [\<poster\>](https://openreview.net/forum?id=XNU4lRHhaU)
+5. Zhao Ji, **Yufei Gu**, Shao Shitong, Zhou Xun, Xiang Liang, Xie Zeke. *Late-to-Early Training: LET LLMs Learn Earlier, So Faster and Better.* In *Proceedings of the 14th International Conference on Learning Representations (ICLR 2026)*. [\<poster\>](https://arxiv.org/abs/2602.05393)
+
+6. Shao Shitong, **Yufei Gu**, Xie Zeke. *FastLightGen: Fast and Light Video Generation with Fewer Steps and Parameters.* In *Proceedings of The IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR 2026)*. [\<poster\>](https://openreview.net/forum?id=XNU4lRHhaU)
 </section>
 
 <section class="publication-block" markdown="1">

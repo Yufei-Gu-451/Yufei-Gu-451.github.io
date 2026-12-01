@@ -48,7 +48,7 @@ title: CV & Contact
 
 <div class="cv-entry">
     <div class="cv-entry-head">
-        <div class="cv-entry-title"><strong>Research Internship (full-time)</strong>, Tencent Hunyuan</div>
+        <div class="cv-entry-title"><strong>Research Internship (full-time)</strong>, Tencent Hunyuan - Pretrain Team</div>
         <div class="cv-entry-date">May 2026 – May 2027</div>
     </div>
     <ul class="cv-entry-details">
@@ -78,7 +78,7 @@ title: CV & Contact
 
 <div class="cv-entry">
     <div class="cv-entry-head">
-        <div class="cv-entry-title"><strong>Research Assistant (remote)</strong>, Fudan University (NLP Group)</div>
+        <div class="cv-entry-title"><strong>Research Assistant (remote)</strong>, Fudan University - NLP Group</div>
         <div class="cv-entry-date">June 2023 – June 2024</div>
     </div>
     <ul class="cv-entry-details">

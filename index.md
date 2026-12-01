@@ -36,7 +36,8 @@ title: Home
         <h2>Recent Updates</h2>
         <hr class="hero-divider" />
         <ul class="news-list">
-          <li><strong>2026-05</strong><span>Starting Research Internship at Hunyuan Pretraining, Rhinoceros Bird Elite Talent Program.</span></li>
+          <li><strong>2026-08</strong><span>Co-authored in <a href="https://hy.tencent.ai/research/elr?langVersion=en"><em>From LR to ELR: A Better Heuristic for Pretraining Dynamics</em></a>, by Tencent Hy Pretrain Team.</span></li>
+          <li><strong>2026-05</strong><span>Starting Research Internship at Hunyuan Pretrain Team, Rhinoceros Bird Elite Talent Program.</span></li>
           <li><strong>2026-03</strong><span>Release of Mano_v2 at <a href="https://github.com/xie-lab-ml/Mano-Restriking-Manifold-Optimization-for-LLM-Training">GitHub:Mano-Restriking-Manifold-Optimization-for-LLM-Training</a>!</span></li>
           <li><strong>2026-02</strong><span>Release of the Mano optimizer and manuscript preprint at <a href="https://arxiv.org/abs/2601.23000">arXiv:2601.23000</a>!</span></li>
           <li><strong>2026-01</strong><span>Two accepted papers at [ICLR'26] and [CVPR'26].</span></li>
@@ -50,6 +51,8 @@ title: Home
         <h2>Highlighted Work</h2>
         <hr class="hero-divider" />
         <ol class="bibliography-list">
+          <li>Zhanpeng Zhou, Wenjie Zhou, <strong>Yufei Gu</strong>, Juqiu Wang, Guanwei Zhang, Ruobing Xie, Xianbiao Qi, Yushi Bai, Kaifeng Lyu, Shunyu Yao. <em>From LR to ELR: A Better Heuristic for Pretraining Dynamics.</em> <em>Tencent Hunyuan Blog</em>, 2026. <a href="https://hy.tencent.ai/research/elr?langVersion=en">&lt;blog&gt;</a></li>
+          <li><strong>Yufei Gu</strong>, Xie Zeke. <em>Mano: Restriking Manifold Optimization for LLM Training.</em> arXiv:2601.23000, 2026. <a href="https://arxiv.org/abs/2601.23000">&lt;preprint&gt;</a></li>
           <li><strong>Tang Qian-Yuan†, Yufei Gu†</strong>, Cai Yunfeng, Sun Mingming, Li Ping, Xie Zeke, et al. <em>Investigating the Overlooked Hessian Structure: From CNNs to LLMs.</em> In <em>Proceedings of the 42nd International Conference on Machine Learning (ICML 2025)</em>. <a href="https://icml.cc/virtual/2025/poster/44080">&lt;poster&gt;</a></li>
           <li><strong>Yufei Gu</strong>, Xiaoqing Zheng, Tomaso Aste. <em>Unraveling the Enigma of Double Descent: an in-depth Analysis Through the Lens of Learned Feature Space.</em> In <em>Proceedings of the 12th International Conference on Learning Representations (ICLR 2024)</em>. <a href="https://iclr.cc/virtual/2024/poster/19184">&lt;poster&gt;</a></li>
           <li>Zhao Ji, <strong>Yufei Gu</strong>, Shao Shitong, Zhou Xun, Xiang Liang, Xie Zeke. <em>Late-to-Early Training: LET LLMs Learn Earlier, So Faster and Better.</em> In <em>Proceedings of the 14th International Conference on Learning Representations (ICLR 2026)</em>. <a href="https://arxiv.org/abs/2602.05393">&lt;poster&gt;</a></li>
@@ -64,7 +67,7 @@ title: Home
       <a class="logo-card" href="https://www.hkust-gz.edu.cn/" target="_blank" rel="noreferrer">
         <img src="./logos/hkustgz_logo_long.png" alt="The Hong Kong University of Science and Technology (Guangzhou)" />
       </a>
-      <a class="logo-card" href="https://xie-lab-ml.github.io/" target="_blank" rel="noreferrer">
+      <a class="logo-card" href="https://github.com/xie-lab-ml" target="_blank" rel="noreferrer">
         <img src="./logos/xleaf_lab_logo_long.png" alt="XLeaf Lab" />
       </a>
     </div>

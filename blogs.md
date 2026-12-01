@@ -10,6 +10,14 @@ permalink: /notes/
 
 <div class="blog-timeline">
 	<article class="blog-timeline-item">
+		<div class="blog-timeline-date">2026.11</div>
+		<div class="blog-timeline-card">
+			<h3><a href="{{ '/notes/scaling-law/' | relative_url }}">The Scaling Perspective and Methodology in LLM Pretraining (Part I): Scaling Laws, Ladders, and Hyperparameter Transfer</a></h3>
+			<p>A review of neural scaling laws and scaling ladder construction in LLM pretraining, examining optimizer efficiency gains and hyperparameter scaling laws for cross-scale transfer.</p>
+		</div>
+	</article>
+
+	<article class="blog-timeline-item">
 		<div class="blog-timeline-date">2026.06</div>
 		<div class="blog-timeline-card">
 			<h3><a href="{{ '/notes/optimizer-framework/' | relative_url }}">Two Theoretical Spectra of Modern Optimizers: Fisher-Approximated and Norm-Constrained</a></h3>
