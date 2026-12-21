@@ -30,7 +30,7 @@ body::after {
   content: "";
   position: fixed;
   top: 0;
-  right: min(4vw, 34px);
+  right: clamp(6px, 2vw, 34px);
   width: 1px;
   height: 100vh;
   background: linear-gradient(180deg, rgba(243, 112, 33, 0) 0%, rgba(243, 112, 33, 0.8) 18%, rgba(129, 216, 208, 0.85) 82%, rgba(129, 216, 208, 0) 100%);
@@ -39,7 +39,9 @@ body::after {
 }
 
 .wrapper {
-  max-width: 1120px;
+  max-width: clamp(960px, 75%, 1440px);
+  padding-inline: clamp(12px, 4vw, 32px);
+  overflow-wrap: anywhere;
 }
 
 .site-header {
@@ -86,7 +88,7 @@ a:hover {
 
 .hero-card {
   display: grid;
-  grid-template-columns: minmax(0, 1.7fr) minmax(280px, 0.85fr);
+  grid-template-columns: minmax(0, 1.7fr) minmax(336px, 0.85fr);
   gap: 28px;
   background: rgba(255, 255, 255, 0.9);
   border: 1px solid rgba(129, 216, 208, 0.42);
@@ -97,6 +99,7 @@ a:hover {
 }
 
 .hero-copy {
+  container-type: inline-size;
   padding: 42px 42px 38px;
   display: flex;
   flex-direction: column;
@@ -267,6 +270,26 @@ a:hover {
   transform: translateY(-1px);
 }
 
+@container (max-width: 600px) {
+  .hero-actions {
+    display: grid;
+    grid-template-columns: repeat(4, auto);
+    gap: 10px;
+  }
+
+  .hero-actions a {
+    padding-inline: 6px;
+    justify-content: center;
+    text-align: center;
+  }
+}
+
+@container (max-width: 450px) {
+  .hero-actions {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
 .section-jump a {
   padding: 8px 14px;
   background: rgba(129, 216, 208, 0.12);
@@ -280,7 +303,7 @@ a:hover {
 }
 
 .hero-side {
-  padding: 42px 32px;
+  padding: 42px 28px;
   background: linear-gradient(180deg, rgba(129, 216, 208, 0.16) 0%, rgba(255, 255, 255, 0.96) 70%);
   border-left: 1px solid rgba(129, 216, 208, 0.4);
   position: relative;
@@ -671,10 +694,6 @@ code {
 }
 
 @media (max-width: 900px) {
-  body::after {
-    display: none;
-  }
-
   .hero-card,
   .content-grid,
   .interest-list,
@@ -721,8 +740,10 @@ code {
   .hero-copy,
   .hero-side,
   .panel,
-  .page-intro {
-    padding: 24px 22px;
+  .page-intro,
+  .cv-block,
+  .publication-block {
+    padding: 24px clamp(16px, 5vw, 22px);
   }
 
   .cv-entry-head {

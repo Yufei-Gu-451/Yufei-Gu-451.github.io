@@ -50,8 +50,8 @@ title: CV & Contact
 
 <div class="cv-entry">
     <div class="cv-entry-head">
-        <div class="cv-entry-title"><strong>Internship (full-time)</strong>, Tencent <a href="https://hy.tencent.ai/">Hunyuan</a> - Pretrain Team</div>
-        <div class="cv-entry-date">May 2026 – May 2027</div>
+        <div class="cv-entry-title"><strong>Internship (full-time)</strong>, Tencent Hunyuan - Pretrain Team</div>
+        <div class="cv-entry-date">May 2026 – Present</div>
     </div>
     <ul class="cv-entry-details">
         <li>Co-designing optimizers, scaling law, and architecture for frontier LLM pretrain.</li>

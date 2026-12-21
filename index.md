@@ -36,7 +36,7 @@ title: Home
         <h2>Recent Updates</h2>
         <hr class="hero-divider" />
         <ul class="news-list">
-          <li><strong>2026-12</strong><span>&lt;TMuon: Tangent Momentum improves Muon for LLM Training&gt; was accepted at [ICLR'27].</span></li>
+          <li><strong>2026-12</strong><span>TMuon: Tangent Momentum improves Muon for LLM Training was accepted at [ICLR'27].</span></li>
           <li><strong>2026-08</strong><span>Co-authored in <a href="https://hy.tencent.ai/research/elr?langVersion=en"><em>From LR to ELR: A Better Heuristic for Pretraining Dynamics</em></a>, by Tencent Hy Pretrain Team.</span></li>
           <li><strong>2026-05</strong><span>Starting an internship with the <a href="https://hy.tencent.ai/">Hunyuan</a> Pretrain Team, Rhinoceros Bird Elite Talent Program.</span></li>
           <li><strong>2026-03</strong><span>Release of Mano_v2 at <a href="https://github.com/xie-lab-ml/Mano-Restriking-Manifold-Optimization-for-LLM-Training">GitHub:Mano-Restriking-Manifold-Optimization-for-LLM-Training</a>!</span></li>
