@@ -27,6 +27,7 @@ title: CV & Contact
     </ul>
 </div>
 
+{% comment %}
 <div class="cv-entry">
     <div class="cv-entry-head">
         <div class="cv-entry-title"><strong>British AS & A-Levels</strong>, Acabridge College, Shanghai</div>
@@ -40,6 +41,7 @@ title: CV & Contact
         <div class="cv-entry-date">Sept 2010 – June 2018</div>
     </div>
 </div>
+{% endcomment %}
 </section>
 
 <section class="cv-block" markdown="1">
@@ -48,17 +50,27 @@ title: CV & Contact
 
 <div class="cv-entry">
     <div class="cv-entry-head">
-        <div class="cv-entry-title"><strong>Research Internship (full-time)</strong>, Tencent Hunyuan - Pretrain Team</div>
+        <div class="cv-entry-title"><strong>Internship (full-time)</strong>, Tencent <a href="https://hy.tencent.ai/">Hunyuan</a> - Pretrain Team</div>
         <div class="cv-entry-date">May 2026 – May 2027</div>
     </div>
     <ul class="cv-entry-details">
-        <li>Developing next-generation optimizers for efficient and advanced LLM Pretraining.</li>
+        <li>Co-designing optimizers, scaling law, and architecture for frontier LLM pretrain.</li>
     </ul>
 </div>
 
 <div class="cv-entry">
     <div class="cv-entry-head">
-        <div class="cv-entry-title"><strong>Research Assistant (full-time)</strong>, HKUST(GZ)</div>
+        <div class="cv-entry-title"><strong>Research Internship (remote)</strong>, 2024 CCF-Baidu Open Fund</div>
+        <div class="cv-entry-date">June 2025 – April 2026</div>
+    </div>
+    <ul class="cv-entry-details">
+        <li>Developing next-generation optimizers for efficient and advanced LLM pretrain.</li>
+    </ul>
+</div>
+
+<div class="cv-entry">
+    <div class="cv-entry-head">
+        <div class="cv-entry-title"><strong>Research Assistant (full-time)</strong>, HKUST(GZ) - xLeaf Lab</div>
         <div class="cv-entry-date">Sept 2024 – Aug 2025</div>
     </div>
     <ul class="cv-entry-details">
