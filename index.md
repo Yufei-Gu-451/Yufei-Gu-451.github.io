@@ -25,7 +25,7 @@ title: Home
         <li><strong>Affiliation</strong><span>The Hong Kong University of Science and Technology (Guangzhou) / DSA Thrust / XLeaf Lab</span></li>
         <li><strong>Email</strong><span><a href="mailto:yufei.gu.451@outlook.com">yufei.gu.451@outlook.com</a><br><a href="mailto:ygu167@connect.hkust-gz.edu.cn">ygu167@connect.hkust-gz.edu.cn</a></span></li>
         <li><strong>Phone</strong><span>(+86) 13122366091</span></li>
-        <li><strong>Profiles</strong><span><a href="https://github.com/Yufei-Gu-451">GitHub</a> · <a href="https://scholar.google.co.uk/citations?user=YIhJgKsAAAAJ&hl=en">Google Scholar</a> · <a href="https://xhslink.com/m/AegSDsj9BHm">RedNote</a></span></li>
+        <li><strong>Profiles</strong><span><a href="https://github.com/Yufei-Gu-451">GitHub</a> · <a href="https://scholar.google.co.uk/citations?user=YIhJgKsAAAAJ&hl=en">Google Scholar</a> · <a href="https://x.com/YufeiGu4">X</a> · <a href="https://xhslink.com/m/AegSDsj9BHm">RedNote</a></span></li>
       </ul>
     </aside>
   </section>
@@ -36,11 +36,14 @@ title: Home
         <h2>Recent Updates</h2>
         <hr class="hero-divider" />
         <ul class="news-list">
+          <li><strong>2026-12</strong><span>&lt;TMuon: Tangent Momentum improves Muon for LLM Training&gt; was accepted at [ICLR'27].</span></li>
           <li><strong>2026-08</strong><span>Co-authored in <a href="https://hy.tencent.ai/research/elr?langVersion=en"><em>From LR to ELR: A Better Heuristic for Pretraining Dynamics</em></a>, by Tencent Hy Pretrain Team.</span></li>
           <li><strong>2026-05</strong><span>Starting Research Internship at Hunyuan Pretrain Team, Rhinoceros Bird Elite Talent Program.</span></li>
           <li><strong>2026-03</strong><span>Release of Mano_v2 at <a href="https://github.com/xie-lab-ml/Mano-Restriking-Manifold-Optimization-for-LLM-Training">GitHub:Mano-Restriking-Manifold-Optimization-for-LLM-Training</a>!</span></li>
           <li><strong>2026-02</strong><span>Release of the Mano optimizer and manuscript preprint at <a href="https://arxiv.org/abs/2601.23000">arXiv:2601.23000</a>!</span></li>
+          {% comment %}
           <li><strong>2026-01</strong><span>Two accepted papers at [ICLR'26] and [CVPR'26].</span></li>
+          {% endcomment %}
           <li><strong>2025-09</strong><span>Starting PhD at HKUST-GZ, XLeaf Lab.</span></li>
         </ul>
       </section>

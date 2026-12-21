@@ -88,11 +88,13 @@ title: CV & Contact
 </section>
 
 <section class="cv-block" markdown="1">
-## Personal CV
+## Social Media
 <hr class="section-divider" />
 
-- <a href="{{ '/cv/english/' | relative_url }}">Yufei_Gu_CV_English</a>
-- <a href="{{ '/cv/chinese/' | relative_url }}">顾宇飞_简历_中文</a>
+- **GitHub:** [Yufei-Gu-451](https://github.com/Yufei-Gu-451)
+- **Google Scholar:** [Yufei Gu](https://scholar.google.co.uk/citations?user=YIhJgKsAAAAJ&hl=en)
+- **X:** [@YufeiGu4](https://x.com/YufeiGu4)
+- **RedNote/小红书:** [篁谷凤](https://xhslink.com/m/AegSDsj9BHm)
 </section>
 
 <section class="cv-block" markdown="1">
@@ -105,10 +107,9 @@ title: CV & Contact
 </section>
 
 <section class="cv-block" markdown="1">
-## Social Media
+## Personal CV
 <hr class="section-divider" />
 
-- **GitHub:** [Yufei-Gu-451](https://github.com/Yufei-Gu-451)
-- **Google Scholar:** [Yufei Gu](https://scholar.google.co.uk/citations?user=YIhJgKsAAAAJ&hl=en)
-- **RedNote/小红书:** [篁谷凤](https://xhslink.com/m/AegSDsj9BHm)
+- <a href="{{ '/cv/english/' | relative_url }}">Yufei_Gu_CV_English</a>
+- <a href="{{ '/cv/chinese/' | relative_url }}">顾宇飞_简历_中文</a>
 </section>
